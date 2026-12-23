@@ -1,0 +1,8 @@
+.obsidian/
+.claudian/
+.trash/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+_apalache-out/

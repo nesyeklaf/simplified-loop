@@ -1,0 +1,812 @@
+{
+  "Graph": {
+    "edges": 11436,
+    "maxShortestExit": 12,
+    "states": 1757
+  },
+  "Learning": {
+    "edges": 2366,
+    "extraEdges": 0,
+    "maxShortestExit": 12,
+    "monitorStates": 913,
+    "projectedCoreEdges": 1339,
+    "states": 913
+  },
+  "Loop": {
+    "edges": 1339,
+    "extraEdges": 0,
+    "maxInternalSteps": 14,
+    "maxShortestExit": 11,
+    "newInputEvents": [
+      "Alternatives",
+      "ChangeIntent",
+      "Changed",
+      "CompareAgain",
+      "Infeasible",
+      "Misses",
+      "NewConflict",
+      "Notice",
+      "Reframe",
+      "Reinterpret",
+      "Reopen",
+      "RepairCriteria",
+      "Replan",
+      "Reprice",
+      "Resume",
+      "RethinkGap",
+      "Revise",
+      "Unblock",
+      "Why"
+    ],
+    "projectedCoreEdges": 1339,
+    "routes": {
+      "Act": [
+        [
+          "Execution",
+          "Awareness"
+        ]
+      ],
+      "Affirm": [
+        [
+          "Reflection",
+          "Success Criteria"
+        ]
+      ],
+      "Alternatives": [
+        [
+          "Evaluation",
+          "Exploration"
+        ]
+      ],
+      "BlockedBySeam": [
+        [
+          "Decision",
+          "Blocked"
+        ],
+        [
+          "Evaluation",
+          "Blocked"
+        ],
+        [
+          "Execution",
+          "Blocked"
+        ],
+        [
+          "Exploration",
+          "Blocked"
+        ],
+        [
+          "Gap Analysis",
+          "Blocked"
+        ],
+        [
+          "Intent",
+          "Blocked"
+        ],
+        [
+          "Planning",
+          "Blocked"
+        ],
+        [
+          "Reflection",
+          "Blocked"
+        ],
+        [
+          "Sensemaking",
+          "Blocked"
+        ],
+        [
+          "Success Criteria",
+          "Blocked"
+        ]
+      ],
+      "ChangeIntent": [
+        [
+          "Decision",
+          "Intent"
+        ]
+      ],
+      "Changed": [
+        [
+          "Decision",
+          "Awareness"
+        ],
+        [
+          "Evaluation",
+          "Awareness"
+        ],
+        [
+          "Execution",
+          "Awareness"
+        ],
+        [
+          "Exploration",
+          "Awareness"
+        ],
+        [
+          "Gap Analysis",
+          "Awareness"
+        ],
+        [
+          "Intent",
+          "Awareness"
+        ],
+        [
+          "Planning",
+          "Awareness"
+        ],
+        [
+          "Reflection",
+          "Awareness"
+        ],
+        [
+          "Sensemaking",
+          "Awareness"
+        ],
+        [
+          "Success Criteria",
+          "Awareness"
+        ]
+      ],
+      "Clarify": [
+        [
+          "Intent",
+          "Sensemaking"
+        ]
+      ],
+      "Close": [
+        [
+          "Achieved",
+          "Completed"
+        ]
+      ],
+      "CompareAgain": [
+        [
+          "Decision",
+          "Evaluation"
+        ]
+      ],
+      "Compared": [
+        [
+          "Evaluation",
+          "Decision"
+        ]
+      ],
+      "Conflict": [
+        [
+          "Reflection",
+          "Success Criteria"
+        ]
+      ],
+      "Decline": [
+        [
+          "Reflection",
+          "Dismissed"
+        ]
+      ],
+      "Defer": [
+        [
+          "Sensemaking",
+          "Deferred"
+        ]
+      ],
+      "Define": [
+        [
+          "Success Criteria",
+          "Gap Analysis"
+        ]
+      ],
+      "Dependency": [
+        [
+          "Planning",
+          "Blocked"
+        ]
+      ],
+      "Failed": [
+        [
+          "Execution",
+          "Awareness"
+        ]
+      ],
+      "Fits": [
+        [
+          "Reflection",
+          "Gap Analysis"
+        ]
+      ],
+      "Formulate": [
+        [
+          "Intent",
+          "Reflection"
+        ]
+      ],
+      "Gap": [
+        [
+          "Gap Analysis",
+          "Exploration"
+        ]
+      ],
+      "Ignore": [
+        [
+          "Sensemaking",
+          "Dismissed"
+        ]
+      ],
+      "Inaction": [
+        [
+          "Decision",
+          "Awareness"
+        ]
+      ],
+      "Infeasible": [
+        [
+          "Planning",
+          "Exploration"
+        ]
+      ],
+      "Investigate": [
+        [
+          "Reflection",
+          "Awareness"
+        ]
+      ],
+      "Match": [
+        [
+          "Gap Analysis",
+          "Reflection"
+        ]
+      ],
+      "Misses": [
+        [
+          "Reflection",
+          "Success Criteria"
+        ]
+      ],
+      "MissingBasis": [
+        [
+          "Success Criteria",
+          "Awareness"
+        ]
+      ],
+      "NeedInput": [
+        [
+          "Intent",
+          "Awareness"
+        ]
+      ],
+      "NewConflict": [
+        [
+          "Evaluation",
+          "Reflection"
+        ]
+      ],
+      "Notice": [
+        [
+          "Awareness",
+          "Sensemaking"
+        ]
+      ],
+      "Observe": [
+        [
+          "Sensemaking",
+          "Awareness"
+        ]
+      ],
+      "Options": [
+        [
+          "Exploration",
+          "Evaluation"
+        ]
+      ],
+      "Partial": [
+        [
+          "Execution",
+          "Awareness"
+        ]
+      ],
+      "Postpone": [
+        [
+          "Reflection",
+          "Deferred"
+        ]
+      ],
+      "Proceed": [
+        [
+          "Decision",
+          "Planning"
+        ]
+      ],
+      "Question": [
+        [
+          "Sensemaking",
+          "Reflection"
+        ]
+      ],
+      "Ready": [
+        [
+          "Planning",
+          "Execution"
+        ]
+      ],
+      "Reconsider": [
+        [
+          "Reflection",
+          "Success Criteria"
+        ]
+      ],
+      "Reframe": [
+        [
+          "Sensemaking",
+          "Intent"
+        ]
+      ],
+      "Reinterpret": [
+        [
+          "Reflection",
+          "Sensemaking"
+        ]
+      ],
+      "Reject": [
+        [
+          "Decision",
+          "Dismissed"
+        ]
+      ],
+      "Release": [
+        [
+          "Abandoning",
+          "Abandoned"
+        ]
+      ],
+      "Reopen": [
+        [
+          "Achieved",
+          "Awareness"
+        ]
+      ],
+      "RepairCriteria": [
+        [
+          "Gap Analysis",
+          "Success Criteria"
+        ]
+      ],
+      "Replan": [
+        [
+          "Execution",
+          "Planning"
+        ]
+      ],
+      "Reprice": [
+        [
+          "Planning",
+          "Evaluation"
+        ]
+      ],
+      "Resume": [
+        [
+          "Deferred",
+          "Awareness"
+        ]
+      ],
+      "RethinkGap": [
+        [
+          "Exploration",
+          "Gap Analysis"
+        ]
+      ],
+      "Revise": [
+        [
+          "Reflection",
+          "Intent"
+        ]
+      ],
+      "Satisfy": [
+        [
+          "Gap Analysis",
+          "Achieved"
+        ]
+      ],
+      "SeekOptions": [
+        [
+          "Exploration",
+          "Awareness"
+        ]
+      ],
+      "Settle": [
+        [
+          "Abandoning",
+          "Abandoning"
+        ],
+        [
+          "Achieved",
+          "Achieved"
+        ]
+      ],
+      "Stop": [
+        [
+          "Decision",
+          "Abandoning"
+        ]
+      ],
+      "TradeOff": [
+        [
+          "Gap Analysis",
+          "Exploration"
+        ]
+      ],
+      "Unblock": [
+        [
+          "Blocked",
+          "Awareness"
+        ]
+      ],
+      "Uncertain": [
+        [
+          "Evaluation",
+          "Awareness"
+        ]
+      ],
+      "Unknown": [
+        [
+          "Gap Analysis",
+          "Awareness"
+        ]
+      ],
+      "Validate": [
+        [
+          "Sensemaking",
+          "Reflection"
+        ]
+      ],
+      "Verify": [
+        [
+          "Sensemaking",
+          "Gap Analysis"
+        ]
+      ],
+      "Wait": [
+        [
+          "Decision",
+          "Deferred"
+        ]
+      ],
+      "Want": [
+        [
+          "Sensemaking",
+          "Intent"
+        ]
+      ],
+      "Why": [
+        [
+          "Success Criteria",
+          "Reflection"
+        ]
+      ]
+    },
+    "states": 423,
+    "witnesses": [
+      "Notice Ignore",
+      "Notice Defer Resume Notice Ignore",
+      "Notice Want Formulate Affirm Define Match Fits Satisfy Close",
+      "Notice Want Formulate Conflict Define TradeOff Options Compared Reject",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Act Notice Verify Match Fits Satisfy Settle Close",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Act Notice Validate Fits Satisfy Settle Close",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Act Notice Verify Match Misses Define Gap Options Compared Stop Settle Release",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Act Notice Question Reconsider Define TradeOff Options Compared Stop Settle Release",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Dependency Unblock Notice Verify Match Fits Satisfy Reopen Notice Verify",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Partial Notice Verify Unknown Notice Question Revise Formulate Affirm",
+      "Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Failed Notice Verify Gap Options Compared ChangeIntent Formulate Conflict",
+      "Notice Want Formulate Affirm Define Gap Options Compared Inaction Notice Validate Fits Satisfy Close",
+      "Notice Want Formulate Affirm Define Gap Options NewConflict Affirm Define TradeOff Options Compared Reject",
+      "Notice Want Formulate Affirm Define Gap Options NewConflict Postpone Resume Notice Question Affirm Define TradeOff Options Compared Wait Resume Notice Verify TradeOff Options Compared Inaction"
+    ]
+  },
+  "Review": {
+    "edges": 27,
+    "maxShortestExit": 4,
+    "states": 21
+  },
+  "Shared": {
+    "decisionPairs": 9,
+    "edges": 5760,
+    "extraEdges": 0,
+    "maxShortestExit": 15,
+    "projectedCoreEdges": 1339,
+    "states": 1257
+  },
+  "System": {
+    "edges": 311595,
+    "extraEdges": 108,
+    "maxShortestExit": 12,
+    "projectedCoreEdges": 1339,
+    "states": 43505
+  },
+  "conflictProjections": 10,
+  "mutations": 13,
+  "projections": 41,
+  "proofs": [
+    "'observedConflict' depends on axioms: [propext, Quot.sound]",
+    "'observedSafe' depends on axioms: [propext, Quot.sound]",
+    "'LoopProof.versionSafety' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'LoopProof.independentPurpose' depends on axioms: [propext]",
+    "'LoopProof.canSettle' does not depend on any axioms",
+    "'LoopProof.cannotSkip' depends on axioms: [propext]"
+  ],
+  "scenarios": {
+    "excerpts": {
+      "assessment": [
+        [
+          "Evaluation",
+          "A:Supports",
+          "Evaluation"
+        ],
+        [
+          "Evaluation",
+          "B:Undermines",
+          "Evaluation"
+        ],
+        [
+          "Evaluation",
+          "NewConflict",
+          "Reflection"
+        ],
+        [
+          "Reflection",
+          "Affirm",
+          "Success Criteria"
+        ],
+        [
+          "Success Criteria",
+          "Define",
+          "Gap Analysis"
+        ],
+        [
+          "Gap Analysis",
+          "TradeOff",
+          "Exploration"
+        ],
+        [
+          "Exploration",
+          "Options",
+          "Evaluation"
+        ],
+        [
+          "Evaluation",
+          "A:Supports",
+          "Evaluation"
+        ],
+        [
+          "Evaluation",
+          "B:Undermines",
+          "Evaluation"
+        ],
+        [
+          "Evaluation",
+          "Compared",
+          "Decision"
+        ]
+      ],
+      "learning": [
+        [
+          "Execution",
+          "Act",
+          "Awareness"
+        ],
+        [
+          "Awareness",
+          "Notice",
+          "Sensemaking"
+        ],
+        [
+          "Sensemaking",
+          "Verify",
+          "Gap Analysis"
+        ],
+        [
+          "Gap Analysis",
+          "Match",
+          "Reflection"
+        ],
+        [
+          "Reflection",
+          "Fits",
+          "Gap Analysis"
+        ],
+        [
+          "Gap Analysis",
+          "Satisfy",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "Settle",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "Close",
+          "Completed"
+        ],
+        [
+          "Completed",
+          "Adopt",
+          "Method adopted"
+        ]
+      ],
+      "receipts": [
+        [
+          "Gap Analysis",
+          "Satisfy",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "ReceiptA",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "ReceiptB",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "Settle",
+          "Achieved"
+        ],
+        [
+          "Achieved",
+          "Close",
+          "Completed"
+        ]
+      ]
+    },
+    "learning": "Remember Notice Want Formulate Affirm Define Gap Options Compared Proceed Ready Act Notice Verify Match Fits Satisfy Settle Close Adopt",
+    "negativeControls": 2,
+    "schedules": [
+      {
+        "A": "Close",
+        "B": "Close",
+        "child": "Completed",
+        "edges": 3433,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 1359
+      },
+      {
+        "A": "Close",
+        "B": "Release",
+        "child": "Completed",
+        "edges": 1994,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 825
+      },
+      {
+        "A": "Release",
+        "B": "Close",
+        "child": "Completed",
+        "edges": 1952,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 811
+      },
+      {
+        "A": "Release",
+        "B": "Release",
+        "child": "Completed",
+        "edges": 1175,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 517
+      },
+      {
+        "A": "Close",
+        "B": "Close",
+        "child": "Completed",
+        "edges": 3433,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 1359
+      },
+      {
+        "A": "Close",
+        "B": "Release",
+        "child": "Completed",
+        "edges": 1952,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 811
+      },
+      {
+        "A": "Release",
+        "B": "Close",
+        "child": "Completed",
+        "edges": 1994,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 825
+      },
+      {
+        "A": "Release",
+        "B": "Release",
+        "child": "Completed",
+        "edges": 1175,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 517
+      },
+      {
+        "A": "Close",
+        "B": "Close",
+        "child": "Abandoned",
+        "edges": 3436,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 1362
+      },
+      {
+        "A": "Close",
+        "B": "Release",
+        "child": "Abandoned",
+        "edges": 1997,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 828
+      },
+      {
+        "A": "Release",
+        "B": "Close",
+        "child": "Abandoned",
+        "edges": 1955,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 814
+      },
+      {
+        "A": "Release",
+        "B": "Release",
+        "child": "Abandoned",
+        "edges": 1178,
+        "receipts": "ReceiptA ReceiptB",
+        "states": 520
+      },
+      {
+        "A": "Close",
+        "B": "Close",
+        "child": "Abandoned",
+        "edges": 3436,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 1362
+      },
+      {
+        "A": "Close",
+        "B": "Release",
+        "child": "Abandoned",
+        "edges": 1955,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 814
+      },
+      {
+        "A": "Release",
+        "B": "Close",
+        "child": "Abandoned",
+        "edges": 1997,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 828
+      },
+      {
+        "A": "Release",
+        "B": "Release",
+        "child": "Abandoned",
+        "edges": 1178,
+        "receipts": "ReceiptB ReceiptA",
+        "states": 520
+      }
+    ],
+    "shared": "Notice Want Formulate Affirm Define Gap Options A:Supports B:Undermines NewConflict Affirm Define TradeOff Options A:Supports B:Undermines Compared Proceed Ready Act Notice Verify Match Fits Satisfy ReceiptA ReceiptB Settle Close"
+  },
+  "sha256": {
+    "Graph.qnt": "d874b81bd22b1d4533549311c0b43a619332508260f4f9f30a570b7f94a924c8",
+    "Learning.qnt": "6d176c157d1f434dc56cf5e437c9e4a8d026391219765b9c1a827b0bb6c0d62e",
+    "Loop.qnt": "0c5a5f7c1f00586f46437f50abdb779205347f2de98373cc91ea7e3e6a02b52b",
+    "Proofs.lean": "8b38225acea4271e1ea088da6893b20705dc8d284b1ba64a1446b4772ba7c6dd",
+    "Review.qnt": "d2e743fa6af8750502d3cdf6661291bc9279449abdc328de7fc210b95b8de918",
+    "Shared.qnt": "25bd218c086650e645f9ce5c5240d991c4e3656f7c745458fba65f5cabadcf3a",
+    "System.qnt": "bc18014ac876aaf6e1fb97b0f533ba6947bb6a134ed906413aed9f5a7a7a7c24",
+    "audit.py": "c5a2992403b029164a4269c9cd1ce1ab69aee0e0bb17d45f787292b1308bc721",
+    "charts.py": "dcb530767f3a511c4b23093fd7a593b0852b6841b61ae69e7cf93cdee867e85b",
+    "check.py": "346767ef6287005607e98d66698a0285df6019984abe6dbf94ec0e509d6e23d8",
+    "scenarios.py": "ddcbe15569ce0deb380d77ba7c36fcdb7c4bee04cada43f01ab6483127ab85b4",
+    "tests/coverage.py": "ef5984948ee149e36669e7c9f7dff4bd9dae997d2c666d70522acd14a190d839"
+  }
+}
